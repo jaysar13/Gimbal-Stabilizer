@@ -26,7 +26,7 @@ The accelerometer measures how gravity's pull is distributed across the X, Y, an
 
 ## Demo
 
-VIDEO AND PHOTO
+VIDEO AND PHOTO SOON
 
 ## How to run it
 
