@@ -1,6 +1,6 @@
 # 2-Axis IMU Gimbal Stabilizer
 
-In this porject, I built a servo-driven platform that actively stays level using real-time motion sensing and closed-loop control.
+In this project, I built a servo-driven platform that actively stays level using real-time motion sensing and closed-loop control.
 
 ## What it does
 
@@ -25,8 +25,15 @@ I wanted to build a real (and first) closed-loop control system. This project in
 The accelerometer measures how gravity's pull is distributed across the X, Y, and Z axes. Since gravity always points straight down at a known strength, the ratio of that pull across axes reveals the exact tilt angle via trigonometry (`atan2`). Each servo is calibrated to its own physical center position, then commanded to move opposite to the measured tilt, recalculated ~50 times per second, so the platform actively resists tilting as the base moves.
 
 ## Demo
+<img width="2773" height="2486" alt="IMG_6826" src="https://github.com/user-attachments/assets/ad8a455b-1695-4dec-9f58-2272dc34bb4d" />
 
-VIDEO AND PHOTO SOON
+https://github.com/user-attachments/assets/9df2b5fe-86e3-4a89-9eae-e6f2961f64b6
+
+
+
+
+
+
 
 ## How to run it
 
